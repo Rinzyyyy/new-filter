@@ -1,5 +1,10 @@
 @import "tailwindcss";
 
+@theme {
+  --breakpoint-xs: 480px;
+}
+
+
 :root {
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
@@ -12,6 +17,7 @@
 body {
   margin: 0;
   padding: 0;
-  background-color: #f8f8f8;
+  color: #fff;
+  background-color: #484848;
 }
 
